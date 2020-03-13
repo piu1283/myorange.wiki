@@ -80,15 +80,15 @@ CREATE TABLE `user_file` (
     `dir_id` INT(11) NOT NULL COMMENT 'id of the dir it belongs to',
     `origin_id`INT(11) NOT NULL COMMENT 'origin_file_id',
     `file_name` VARCHAR(255) NOT NULL COMMENT 'file_name',
-	`file_type` file_type_enum NOT NULL DEFAULT 'DOCUMENT' COMMENT 'file type',
-	#`suffixe` varchar(10) NOT NULL DEFAULT 'txt' COMMENT 'file suffixes when it first upload'
+    `file_type` file_type_enum NOT NULL DEFAULT 'DOCUMENT' COMMENT 'file type',
+    `suffixe` varchar(10) NOT NULL DEFAULT 'txt' COMMENT 'file suffixes when it first upload'
     `file_status` file_status_enum NOT NULL DEFAULT NORMAL COMMENT 'file_status [normal,delete, shared]',
     `create_time` TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP COMMENT 'create_time',
     `modify_time` TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP COMMENT 'modify_time',
     `delete_time` TIMESTAMP ON UPDATE CURRENT_TIMESTAMP COMMENT 'delete time',
 ) COMMENT 'user file table';
 
-CREATE TABLE `user_file` (
+CREATE TABLE `user_dir` (
     `dir_id` serial PRIMARY KEY NOT NULL COMMENT 'id',
     `user_id` INT(11) NOT NULL COMMENT 'user_id',
     `path` LTREE NOT NULL COMMENT 'dir path',
