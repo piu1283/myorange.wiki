@@ -1,3 +1,4 @@
+```sql
 DROP TABLE IF EXISTS `t_user`;
 CREATE TABLE `t_user` (
   `id` INT(11) auto_increment PRIMARY KEY COMMENT 'id',
@@ -103,3 +104,4 @@ CREATE TABLE `user_dir` (
 	`deleted` boolean NOT NULL DEFAULT false COMMENT 'is_delete',
 	`default` boolean NOT NULL DEFAULT false COMMENT 'default, every user will have an default dir called root'
 ) COMMENT 'user dir table';
+```
